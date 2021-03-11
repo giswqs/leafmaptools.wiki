@@ -15,7 +15,7 @@ This is an emerging list of possible features to be implemented in this reposito
 - allow tools to be used outside a map, but in the notebook if possible
 - address some issues with existing ipyleaflet layers/controls like `LayersControl`
 - add some tests if possible
-- make tools expand/reduce to save space on the map if not needed
+- make tools expand/collapse to save space on the map if not needed
 - give tools a close button to save even more space
 - provide a "main tool" (tool bar) to find and use other tools
 
