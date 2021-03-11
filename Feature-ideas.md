@@ -4,6 +4,9 @@ This is an emerging list of possible features to be implemented in this reposito
 
 - add more value to the already rich Jupyter widgets (ipywidgets) and ipyleaflet ecosystem 
 - provide a home for reusable map tools (widgets/layers/controls) people tend to write after using ipyleaflet for a while
+- have tools integrated with the existing ipyleaflet/ipywidgets ecosystem
+- provide builtin tools with no dependencies on other packages, but also
+- provide dedicated tools for other packages like geemap   
 - integrate into ipyleaflet at some point of time if that appears useful
 
 ## Infrastructure
