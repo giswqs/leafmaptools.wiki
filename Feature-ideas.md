@@ -18,6 +18,8 @@ This is an emerging list of possible features to be implemented in this reposito
 - make tools expand/collapse to save space on the map if not needed
 - give tools a close button to save even more space
 - provide a "main tool" (tool bar) to find and use other tools
+- add/remove tools to/from by calling some function/method in a Jupyter cell
+- add/remove tools to/from via the tool bar GUI  
 
 ## Candidate tools
 
